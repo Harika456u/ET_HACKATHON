@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.example.safeshield.ui.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_ai_assistant"
+        android:name="com.example.safeshield.ui.AiAssistantFragment"
+        android:label="AI Assistant"
+        tools:layout="@layout/fragment_ai_assistant" />
+
+    <fragment
+        android:id="@+id/navigation_link_checker"
+        android:name="com.example.safeshield.ui.LinkCheckerFragment"
+        android:label="Link Checker"
+        tools:layout="@layout/fragment_link_checker" />
+
+    <fragment
+        android:id="@+id/navigation_report_fraud"
+        android:name="com.example.safeshield.ui.ReportFraudFragment"
+        android:label="Report Fraud"
+        tools:layout="@layout/fragment_report_fraud" />
+
+    <fragment
+        android:id="@+id/navigation_message_analysis"
+        android:name="com.example.safeshield.ui.MessageAnalysisFragment"
+        android:label="Analyze Message"
+        tools:layout="@layout/fragment_message_analysis" />
+
+    <fragment
+        android:id="@+id/navigation_screenshot_analysis"
+        android:name="com.example.safeshield.ui.ScreenshotAnalysisFragment"
+        android:label="Screenshot Analysis"
+        tools:layout="@layout/fragment_screenshot_analysis" />
+
+</navigation>

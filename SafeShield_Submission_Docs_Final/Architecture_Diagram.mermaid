@@ -1,0 +1,31 @@
+```mermaid
+graph TD
+    %% Core Client Side
+    A[Mobile App - SafeShield] -->|MVVM Architecture| B(ViewModel Layer)
+    B --> C{Repository Layer}
+    
+    %% Local Processing
+    C -->|On-Device Processing| D[ML Kit OCR Service]
+    D -->|Extract Text| C
+    
+    %% Cloud Services
+    C -->|Network Request - Retrofit| E[Gemini 2.5 Flash API]
+    C -->|Authentication| F[Firebase Auth]
+    C -->|Data Storage| G[Cloud Firestore]
+    
+    %% Internal Logic
+    E -->|Scam Probability & NLP| C
+    
+    %% UI Components
+    A --> H((UI Components - Material 3))
+    H --> I[Dashboard Fragment]
+    H --> J[AI Assistant Fragment]
+    H --> K[Analysis Fragments]
+    H --> L[Report Fraud Form]
+    
+    %% Flow
+    I -->|User Action| B
+    J -->|Query| B
+    K -->|Text/Image| B
+    L -->|Submit Data| B
+```
